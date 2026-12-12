@@ -1,0 +1,39 @@
+[build-system]
+requires = ["uv_build==0.13.5"]
+build-backend = "uv_build"
+
+[project]
+name = "patient2agent"
+version = "0.1.0"
+description = "CS329Z reproducibility package: one invented E46 investigation case from Patient2Agent"
+readme = "README.md"
+requires-python = "==3.12.15"
+# Submission-only change: openpyxl was dropped because the selected E46 path never imports it.
+dependencies = [
+    "openai-agents>=0.24.0,<0.25",
+    "pydantic>=2.14.3,<3",
+]
+
+[project.scripts]
+p2a-example = "patient2agent.submission.example:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1,<10",
+    "ruff>=0.17.2,<0.18",
+]
+
+[tool.uv]
+required-version = "==0.13.5"
+default-groups = ["dev"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-config --strict-markers --import-mode=importlib --disable-plugin-autoload"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

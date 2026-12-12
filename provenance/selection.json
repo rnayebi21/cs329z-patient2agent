@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-12-12T12:02:18Z",
+  "recorded_before_running_example": true,
+  "paper_study": "E46 provenance-aware adaptive investigation (CS329Z final report, Methods 'Matched preparation and a common writer' / 'Comparison calculation and scoring', Results 'Provenance rules match adaptive workflows on E46', Table tab:investigation)",
+  "generator": "patient2agent.synthetic.investigation.make_case",
+  "seed": 20261211,
+  "case_index": 8,
+  "expected_task_id_from_frozen_e46_cases": "case_8c241ec3b3b03c35",
+  "family": "interacting",
+  "why_this_case": "First interacting-constraint case in the frozen generator order; experiments/e46_adaptive_investigation/RESULTS.md uses it as the 'Worked invented example', where pooled early-reference changes differ from the requested estimator.",
+  "default_workflow": "single (single investigator) with InvestigationScriptedModel through the OpenAI Agents SDK",
+  "optional_contrast_workflows": ["fixed", "provenance_rules"],
+  "not_run_by_default": "the other 15 cases and the remaining workflows",
+  "data": "invented; no participant record"
+}

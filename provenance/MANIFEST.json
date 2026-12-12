@@ -1,0 +1,288 @@
+{
+  "purpose": "Provenance of the CS329Z reproducibility package (local copy, no git history).",
+  "source_repository": "Patient2Agent research checkout (read-only; not distributed)",
+  "source_git_head": "d2846024894a1eb95c09dd0aa70a85a422dfad90",
+  "source_working_tree_note": "The research checkout had uncommitted changes and untracked files when copied, including most E46 modules; HEAD alone does not contain them. Hashes below identify the exact copied bytes. matches_e46_frozen_source_sha256 compares each file with experiments/e46_adaptive_investigation/config.json (frozen 2026-12-10T22:54Z before E46 hosted inference); null means the file was not part of that freeze.",
+  "copied_utc": "2026-12-12",
+  "copy_method": "byte copy into new files (no symlinks or hard links); explicit file list",
+  "copied_files": [
+    {
+      "path": "src/patient2agent/__init__.py",
+      "source_sha256": "18c612e6cadf4948fd729586878b9222e4cb113467c0990d5f27d442ca0835cb",
+      "destination_sha256": "18c612e6cadf4948fd729586878b9222e4cb113467c0990d5f27d442ca0835cb",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/agent/__init__.py",
+      "source_sha256": "875b9329ad0543667b98c54cc1f0db0c69c37a058aa5d6580ce36dc76d521adc",
+      "destination_sha256": "875b9329ad0543667b98c54cc1f0db0c69c37a058aa5d6580ce36dc76d521adc",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/agent/budget.py",
+      "source_sha256": "65beeed0bf4339b6ab5b3030c265bf6a8e4ca68dde2c5ab2a68a2a5bac5d5bbc",
+      "destination_sha256": "65beeed0bf4339b6ab5b3030c265bf6a8e4ca68dde2c5ab2a68a2a5bac5d5bbc",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/agent/budget_diagnostics.py",
+      "source_sha256": "a2158c62c409b11e339291015818fc528f04ad7db76ecb358072475c5557a637",
+      "destination_sha256": "a2158c62c409b11e339291015818fc528f04ad7db76ecb358072475c5557a637",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "untracked_not_in_head",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/agent/compact.py",
+      "source_sha256": "1a3abdd2feba18f645f64fe93e0c9cd7b677f8412c2cf1e4e97ad2d30ec9e479",
+      "destination_sha256": "1a3abdd2feba18f645f64fe93e0c9cd7b677f8412c2cf1e4e97ad2d30ec9e479",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "untracked_not_in_head",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/agent/config.py",
+      "source_sha256": "b4707d8223c6b03d3f090903e5d6ee681b29e33d6fb23c43255e03de29266d50",
+      "destination_sha256": "b4707d8223c6b03d3f090903e5d6ee681b29e33d6fb23c43255e03de29266d50",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/agent/investigation.py",
+      "source_sha256": "6470338002e826bbc6e5e2a23acd49e85907fa381743df00373bedf37c3355eb",
+      "destination_sha256": "6470338002e826bbc6e5e2a23acd49e85907fa381743df00373bedf37c3355eb",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "untracked_not_in_head",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/agent/investigation_offline.py",
+      "source_sha256": "58fa101bf6fcadc177d48d7aec43b3153b57b05bb2df4111299ffd81069cc2c1",
+      "destination_sha256": "58fa101bf6fcadc177d48d7aec43b3153b57b05bb2df4111299ffd81069cc2c1",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "untracked_not_in_head",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/agent/multimodal_offline.py",
+      "source_sha256": "46f7602dc759212a6d85d95d8a11313579b96ecfe79fb2aaffe8e815bf32daca",
+      "destination_sha256": "46f7602dc759212a6d85d95d8a11313579b96ecfe79fb2aaffe8e815bf32daca",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/agent/provider.py",
+      "source_sha256": "6b8de2be1a5327fe186a1a1b279510482f5d1871c5a28d33a0e4f02cf0b078bb",
+      "destination_sha256": "6b8de2be1a5327fe186a1a1b279510482f5d1871c5a28d33a0e4f02cf0b078bb",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/agent/review_runtime_v2.py",
+      "source_sha256": "2893dd93d7a9a6484da5ec5feff6318ee909fa95405241a9f7f319bd7dad3679",
+      "destination_sha256": "a2a2d1c5c6545e7cedb6933a22a396e5663fdf5e185b79f8c0fd90ad3e9894c4",
+      "byte_identical_copy": false,
+      "source_state_vs_head": "untracked_not_in_head",
+      "matches_e46_frozen_source_sha256": true,
+      "submission_edit": "The lazy import of patient2agent.real_data.boundaries (real-data hosted-use policy, not distributed) is replaced by a PermissionError. Only reachable for non-synthetic tasks, which InvestigationTask already rejects; synthetic behavior is unchanged."
+    },
+    {
+      "path": "src/patient2agent/agent/tracing.py",
+      "source_sha256": "a36d10454e4394e8055431c6d7d668ea22bf19efecbd206976a98c9f7b6d40d4",
+      "destination_sha256": "a36d10454e4394e8055431c6d7d668ea22bf19efecbd206976a98c9f7b6d40d4",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/evaluation/__init__.py",
+      "source_sha256": "d770d938b06a3594d250e20b1b0435bf224d1560daefe323b579712a5df34739",
+      "destination_sha256": "d770d938b06a3594d250e20b1b0435bf224d1560daefe323b579712a5df34739",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/evaluation/investigation.py",
+      "source_sha256": "0c2618b44f77faf38881fba7e782668e171faef2e3d56a3cdd2797a0cae89305",
+      "destination_sha256": "0c2618b44f77faf38881fba7e782668e171faef2e3d56a3cdd2797a0cae89305",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "untracked_not_in_head",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/evaluation/policy.py",
+      "source_sha256": "a754b23638d0aa0471871e393bd0ab53aef98b25916ed6efb820205d145bb3f3",
+      "destination_sha256": "a754b23638d0aa0471871e393bd0ab53aef98b25916ed6efb820205d145bb3f3",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/record/__init__.py",
+      "source_sha256": "2a9ab916191d53e49af0b9419ac607cf2b204636da221074a20e4eac5515b4bd",
+      "destination_sha256": "2a9ab916191d53e49af0b9419ac607cf2b204636da221074a20e4eac5515b4bd",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/record/models.py",
+      "source_sha256": "975e64f0ff81ac2c981a2e04ba6071fcf23945512c2ea5c402d2ffdbc87d17dd",
+      "destination_sha256": "975e64f0ff81ac2c981a2e04ba6071fcf23945512c2ea5c402d2ffdbc87d17dd",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/synthetic/__init__.py",
+      "source_sha256": "9d6b43834b672f7675da26d917a5f52a75e6b1ee7e798633dedf3fbb1923f9b4",
+      "destination_sha256": "9d6b43834b672f7675da26d917a5f52a75e6b1ee7e798633dedf3fbb1923f9b4",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/synthetic/investigation.py",
+      "source_sha256": "5ec0df6c2df0f079e847d2f39298ceb7be5a6087a39898ec7cda4fbacd8ee94e",
+      "destination_sha256": "5ec0df6c2df0f079e847d2f39298ceb7be5a6087a39898ec7cda4fbacd8ee94e",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "untracked_not_in_head",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/tasks/__init__.py",
+      "source_sha256": "6af43ac3384f4f4a0ef08bc426efd0052258373d0797e46c555fedd580ff55a1",
+      "destination_sha256": "6af43ac3384f4f4a0ef08bc426efd0052258373d0797e46c555fedd580ff55a1",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/tasks/investigation.py",
+      "source_sha256": "afc66401a0c54081302ae4558dffb7d7205a314cf029282052817489bb193ffa",
+      "destination_sha256": "afc66401a0c54081302ae4558dffb7d7205a314cf029282052817489bb193ffa",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "untracked_not_in_head",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/tools/__init__.py",
+      "source_sha256": "f404b379a57d02eb39fd675d5eb3a63dbd8c4a678410e365292944d15eedc9a8",
+      "destination_sha256": "f404b379a57d02eb39fd675d5eb3a63dbd8c4a678410e365292944d15eedc9a8",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/tools/investigation.py",
+      "source_sha256": "2069a78046660940d77fbd2d6b7c93f1cd0cc0425e236a4000acf7721e0f3333",
+      "destination_sha256": "2069a78046660940d77fbd2d6b7c93f1cd0cc0425e236a4000acf7721e0f3333",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "untracked_not_in_head",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/views/__init__.py",
+      "source_sha256": "82e9c53c4f959060af99a8908f2cec6915ba226db1dc22e112c2f3f0a6c1a5f6",
+      "destination_sha256": "82e9c53c4f959060af99a8908f2cec6915ba226db1dc22e112c2f3f0a6c1a5f6",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "src/patient2agent/views/patient.py",
+      "source_sha256": "a5e04934dc7543728d201e34acbd2ac987773eaca7ee7c7bdcc5625508c757eb",
+      "destination_sha256": "a5e04934dc7543728d201e34acbd2ac987773eaca7ee7c7bdcc5625508c757eb",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "tests/test_investigation.py",
+      "source_sha256": "bcb1eb908411c08e71c5522a146edea708ae45c99717ccb9f1f12bb3d489300d",
+      "destination_sha256": "bcb1eb908411c08e71c5522a146edea708ae45c99717ccb9f1f12bb3d489300d",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "untracked_not_in_head",
+      "matches_e46_frozen_source_sha256": true
+    },
+    {
+      "path": "tests/conftest.py",
+      "source_sha256": "1fc3540416567792d8d989deb475a6cf70107e44388ae6f9f1036bf5058a70e4",
+      "destination_sha256": "84b28a8c6bdc134b16e2f08df8193155d80f4daaff8a396514a84dba3ae9345c",
+      "byte_identical_copy": false,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": null,
+      "submission_edit": "Reduced to the autouse network guard. Removed --live-llm/--real-data options and fixtures importing modules that are not distributed (synthetic.cohort)."
+    },
+    {
+      "path": "uv.lock",
+      "source_sha256": "5ff97fdf46f6d6b01dedd14c78f14a7caea90a337f0ce855cbc0bb9aab617281",
+      "destination_sha256": "d1ccc49c53c47bda33f8d8f030b93ce64368cf53804b23ce7e78bceb51c8114a",
+      "byte_identical_copy": false,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": true,
+      "submission_edit": "Copied, then regenerated with uv 0.13.5 `uv lock` after pruning dependencies (openpyxl and the data/notebooks groups and hypothesis removed). 137 -> 48 packages; every retained package keeps the source-locked version, source and artifact hashes."
+    },
+    {
+      "path": ".python-version",
+      "source_sha256": "845c494b4a7e1a741db19fd42eda239d3ee03b65f08276008943349a3055c9cc",
+      "destination_sha256": "845c494b4a7e1a741db19fd42eda239d3ee03b65f08276008943349a3055c9cc",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "identical",
+      "matches_e46_frozen_source_sha256": null
+    },
+    {
+      "path": "paper/main.pdf",
+      "source_sha256": "dd3fd400aeeacac90d894d18bb0fd7947db860c23c14e1a11d3138cecce81efa",
+      "destination_sha256": "dd3fd400aeeacac90d894d18bb0fd7947db860c23c14e1a11d3138cecce81efa",
+      "byte_identical_copy": true,
+      "source_state_vs_head": "untracked_not_in_head",
+      "matches_e46_frozen_source_sha256": null,
+      "note": "Reference copy of the final report. The research paper was rebuilt during packaging (source mtime 2026-12-12 22:09 local); this is that rebuilt version. Text was extracted and scanned for participant identifiers before inclusion: only aggregate counts, author/acknowledgment names and citations."
+    }
+  ],
+  "frozen_e46_artifacts_used_by_hash_only": {
+    "experiments/e46_adaptive_investigation/synthetic-cases.json": "619db71033b0bb5d382cda15bd3d9085807c28f1d43c9c4ef07e2bcd817ee4f2",
+    "experiments/e46_adaptive_investigation/references.json": "2b29fc942b8412129beb4704958e9bcf37992c767bec6fbddee5363cf1b5095e",
+    "case_8_task_canonical_sha256": "3bb41fd568d959216d3eac0dcccf655519fee6d7449ea42e0f036582f3f7d607",
+    "case_8_reference_canonical_sha256": "f077607e16193314ca8e0b0b4f4d13bb1d7ea23afb48883a3a5a05789445f45b",
+    "note": "Neither file is distributed. The example regenerates case 8 and recomputes its reference, then compares canonical hashes."
+  },
+  "derived_files": {
+    "pyproject.toml": "Derived from the source pyproject.toml: same package name, version, Python and uv pins, build backend, pytest/ruff settings. Runtime dependency openpyxl and the data/notebooks groups and hypothesis were dropped (not imported by this path); console script p2a-example added; source script `patient2agent` (whose __main__ imports many undistributed modules) not included."
+  },
+  "not_copied": "Everything else, including .git, .venv, .env, credentials, notebooks, participant data and outputs, experiment artifacts, the research __main__.py CLI, live session and spend-ledger modules (agent/spend.py, evaluation/live.py), and real-data code.",
+  "license": "The research checkout contains no license file; none is added or implied here.",
+  "handoff_scaffold_files": {
+    "committed": [
+      ".gitignore"
+    ],
+    "local_only_not_published": [
+      "CLAUDE.md",
+      "CLAUDE_CODE_PROMPT.md"
+    ],
+    "note": "Present in the destination before packaging (task handoff) and kept unchanged. The two instruction files contain local paths and are excluded from the public repository."
+  },
+  "submission_only_files": [
+    ".env.example",
+    "README.md",
+    "REPRODUCIBILITY.md",
+    "VERIFICATION.md",
+    "pyproject.toml",
+    "scripts/verify_fresh_copy.sh",
+    "src/patient2agent/submission/__init__.py",
+    "src/patient2agent/submission/__main__.py",
+    "src/patient2agent/submission/example.py",
+    "tests/test_submission_example.py"
+  ]
+}
